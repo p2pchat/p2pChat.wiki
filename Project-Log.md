@@ -15,13 +15,12 @@
 
 # Sprint 1
 ## Evan Vander Hoeven
-### Date: 09/16/2019
-1. I created the empty repository and added some passive constraints on merging branches in github.
-2. I will begin researching the legal aspects, constraints, etc. regarding this type of application.
-3. Nothing is stopping me from doing my research.
-4. 15.6%
-
 ## Austin Scott
+### Date: 09/16/2019
+1. I configured CI with Circle-CI and configured a user story system with GitHub issues. 
+2. I will create a wiki page with instructions on how to write Unit Tests.
+3. No.
+4. 15.6%
 ## Nicholas La Belle
 ### Date: 09/16/2019
 1. I have not done anything beside picking User Stories.
