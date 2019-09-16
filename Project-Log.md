@@ -17,4 +17,9 @@
 ## Evan Vander Hoeven
 ## Austin Scott
 ## Nicholas La Belle
+### Date: 09/16/2019
+1. I have not done anything beside picking User Stories.
+2. I will begin research on Chat Formatting for Android.
+3. There is nothing blocking me.
+4. 75%.
 ## Nick Zolondek
