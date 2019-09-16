@@ -1,6 +1,29 @@
 # Objective
-* Applications which involve communication between devices are subject to a plethora of laws. The purpose of this wiki-page is to provide a list of those laws which could apply to this application, both in the United States and the rest of the world. 
-* This page will also include a whitelist of countries where it is confirmed that running this application as an open source project is legal. 
+* Applications which involve communication between devices are subject to a plethora of laws. The purpose of this wiki-page is to provide a list of those laws which _could_ apply to this application, both in the United States and the rest of the world. 
+* This page will also include a whitelist of countries where it is reasonable to believed that running this application as an open source project is legal. 
+* In no case should this document be used as legal advice. Nor should anybody use this as a definitive guide to laws relating to chat / messaging applications or peer to peer communication applications. This assembly of legal concepts was written by computer scientists, not lawyers.
 
-## Terms of note when trying to decrypt laws from the United States:
+# Laws and Considerations for the United States
+TL;DR this app is legal to run in the United States, but there are ways in which your privacy may be compromised, and while the app is legal, using it in an illegal manner is still illegal.
+## Terms of note when trying to understand laws from the United States:
 The Financial Industry Regulatory Authority (FINRA) declared in December of 2007 that "electronic communications", "email", and "electronic correspondence" are terms that may be used interchangeably in laws and includes messaging applications such as P2P chat.
+
+## Privacy Laws
+* The United States does not protect text messages under the fourth amendment based on the notion of control. Commonly cited precedent includes but is not limited to [STATE OF OKLAHOMA v. Marcum](http://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=472633) and [United States v. Jones](https://cases.justia.com/federal/appellate-courts/ca11/12-12848/12-12848-2013-06-05.pdf?ts=1411125210) although the later ought not be confused with the other United States v. Jones, which dealt with privacy issues relating to GPS trackers on cars, not text messages. 
+* The Notion of Control in the context of the fourth amendment states that when you hit "send" on a text message, you relinquish control of that text message, including the ability to keep that message private. This is based under the premise that once a message is sent to its recipient, while the form of communication may have been private, the recipient has the ability to share the messages, via screenshots or by any other means. In layman's terms, once you hit send, that message is no longer private and could be used against you in a United States court of law.
+* In order for someone to use text messages in a court of law, they have to prove who wrote and sent the messages. 
+* The fourth amendment still prevents law enforcement from arbitrarily reading your text messages. They will require a warrant to acquire your text messages **unless** given willingly by the person you sent your messages to (this may be referred to as one-party consent law, and federally applies, however state agencies are subject to state laws which naturally vary by state).
+* Magistrate Judge Kandis Westmore of the U.S. District Court in Oakland, California, [issued a ruling denying a search warrant that dealt with both Fourth and Fifth Amendment rights](https://assets.documentcloud.org/documents/5684307/Gov-Uscourts-Cand-336910-1-0.pdf) which means that law enforcement cannot force you to use biometric data to unlock your device. However, if they can gain access to your phone via other means, they could read all the data stored on this application.
+
+## The legal issue of peer to peer (P2P) applications in the United States
+This section could be its own academic paper, because the legal history is tremendous. There are a number of issues stemming from P2P applications. The two main areas of the law P2P applications have concerns involve the distribution of copyrighted material and net neutrality. 
+
+The issue of copyrighted materials is simple for the purposes of this application. In the past, people have used peer to peer networks to distribute and download copyrighted materials without the permission of the copyright owner. While the distribution of copyrighted materials is illegal, the Peer to Peer delivery method has no laws explicitly written against it. In other words, you can use this app for communication, but you can't use this app to share copyrighted materials with your friends. 
+
+In the line of net neutrality, with the end of certain Net Neutrality laws in 2018, this area of the law is subject to change. The primary legal scope resides in peer to peer networks, such as the Tor network, which has a history of being used for distributing illegal content. While attempts have been made by internet service providers to make peer to peer networks illegal, they have failed, instead resorting to throttling the bandwidth of such networks. However, this legal battle has no bearing on the legality of this application, since it is using a device to device communication framework, and is not communicating with internet service providers.
+
+# Laws and Considerations for Canada
+## Privacy Laws
+* The [Supreme Court of Canada has decided in 2017](https://scc-csc.lexum.com/scc-csc/scc-csc/en/item/16896/index.do) that text messages are considered private, even after being sent and received by the recipient. This was an overturning of the [2016 decision](http://www.ontariocourts.ca/decisions/2016/2016ONCA0542.pdf). This means that text messages have a reasonable expectation of privacy under The Canadian Charter of Rights and Freedoms, furthermore that privacy extends after the message leaves the sender, which is a difference from laws in the United States.
+
+# Laws and Considerations for member nations of the European Union
