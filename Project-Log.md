@@ -15,6 +15,12 @@
 
 # Sprint 1
 ## Evan Vander Hoeven
+### Date: 09/16/2019
+1. I created the empty repository and added some passive constraints on merging branches in github.
+2. I will begin researching the legal aspects, constraints, etc. regarding this type of application.
+3. Nothing is stopping me from doing my research.
+4. 60%
+
 ## Austin Scott
 ## Nicholas La Belle
 ### Date: 09/16/2019
