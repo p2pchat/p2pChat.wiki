@@ -28,3 +28,8 @@
 3. There is nothing blocking me.
 4. 75%.
 ## Nick Zolondek
+###Date: 09/16/2019
+1. I had started researching about linters, mostly the science of "how it works". 
+2. I will begin looking into "How to get started into implementing it on an android studio project". 
+3. Nothing is blocking me. 
+4. 15.6% chance of completion. 
