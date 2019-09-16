@@ -1,0 +1,3 @@
+# Objective
+* Applications which involve communication between devices are subject to a plethora of laws. The purpose of this wiki-page is to provide a list of those laws which could apply to this application, both in the United States and the rest of the world. 
+* This page will also include a whitelist of countries where it is confirmed that running this application as an open source project is legal. 
