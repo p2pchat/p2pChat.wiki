@@ -19,6 +19,14 @@ acceptance criteria:
 - the documentation must consider if not include a terms of service and a privacy policy
 
 ### As a programmer, I need a framework for communicating with WI-FI direct so that we can figure out P2P communication between devices.
+acceptance criteria:
+- documentation on the wiki, including links to sources, must be written
+- the documentation must include:
+    - how to interact with wi-fi direct
+    - the limitations of wi-fi direct
+    - any device / hardware limitations
+    - data formats for communication
+- a minimum viable prototype, demonstrating that we can send signals peer to peer, between two devices.
 
 # Nicholas La Belle
 
