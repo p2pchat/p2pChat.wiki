@@ -14,6 +14,7 @@
 2. For building a Chat application with Flutter you only require 4 dart files: [flutter build a chat app](https://medium.com/@peterekeneeze/flutter-build-a-chat-app-2630171f92f2)
 3. Integrating Flutter into an existing Android project can be done by following the steps in this link: [Flutter Integration](https://medium.com/@tpolansk/integrating-flutter-into-an-existing-app-part-one-flutter-with-submodules-9b633ff3cf10)
 
-## Using Chat SDK Android for handling front end
+## Using Chat SDK Android(CSA) for handling front end
 1. This an entire open source frontend for a project.
 2. In order to download CSA the steps are included in this link: [Adding CSA](https://github.com/chat-sdk/chat-sdk-android/#adding-the-chat-sdk-to-your-project)
+3. One issue with this approach would be that there is probably significant parts of the code that will have to removed or replaced because CSA is designed to work with a server through a network adaptor. 
