@@ -15,6 +15,12 @@
 
 # Sprint 1
 ## Evan Vander Hoeven
+### Date: 09/16/2019
+1. I created the empty repository and added some passive constraints on merging branches in github.
+2. What will you work on before the next class? I will begin researching the legal challenges and issues regarding a peer to peer application.
+3. Nothing is currently blocking me.
+4. 15.6%
+
 ## Austin Scott
 ### Date: 09/16/2019
 1. I configured CI with Circle-CI and configured a user story system with GitHub issues. 
