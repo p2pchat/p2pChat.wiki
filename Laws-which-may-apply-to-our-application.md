@@ -26,4 +26,7 @@ In the line of net neutrality, with the end of certain Net Neutrality laws in 20
 ## Privacy Laws
 * The [Supreme Court of Canada has decided in 2017](https://scc-csc.lexum.com/scc-csc/scc-csc/en/item/16896/index.do) that text messages are considered private, even after being sent and received by the recipient. This was an overturning of the [2016 decision](http://www.ontariocourts.ca/decisions/2016/2016ONCA0542.pdf). This means that text messages have a reasonable expectation of privacy under The Canadian Charter of Rights and Freedoms, furthermore that privacy extends after the message leaves the sender, which is a difference from laws in the United States.
 
+## Peer-to-peer networking in Canada
+Canada's legal system has experience much of the same issues as the United States in regards to the illegal distribution of copyrighted media over peer-to-peer networks, but not to the same extent that the United States has. Canada has come to the same conclusion that the United States has, while copyright infringement is illegal regardless of the use of a peer-to-peer network, merely running a peer-to-peer connection is not illegal. 
+
 # Laws and Considerations for member nations of the European Union
