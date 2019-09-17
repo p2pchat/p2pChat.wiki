@@ -30,3 +30,13 @@ In the line of net neutrality, with the end of certain Net Neutrality laws in 20
 Canada's legal system has experience much of the same issues as the United States in regards to the illegal distribution of copyrighted media over peer-to-peer networks, but not to the same extent that the United States has. Canada has come to the same conclusion that the United States has, while copyright infringement is illegal regardless of the use of a peer-to-peer network, merely running a peer-to-peer connection is not illegal. 
 
 # Laws and Considerations for member nations of the European Union
+## Privacy Laws
+* The biggest factor of all privacy laws in the European Union are the [GDPR regulations](https://eugdpr.org/) which includes [99 different articles](https://gdpr-info.eu/) protecting user privacy. Any [mobile application must follow a few essential rules](https://www.privacypolicies.com/blog/gdpr-compliance-apps/) to comply with GDPR regulations:
+* Any application that wishes to access personal data must do so only with the explicit permission of the app user. Personal data includes but is not limited to: contacts, photos, name and address of the user, genetic data, biometric data, and even the mac or IP address has been included in the definition of personal data.
+* Data protection must be included in an apps design, and settings must be configured for maximum data protection by default. 
+* The user has the right to be forgotten. 
+* All data collection requirements must be opt-in rather than opt-out, before a user can opt-in for any data collection, they must be made aware of what data is being collected and to what extent. This information also must be written in plain, easy to understand text rather than complex legal terms. The burden of proof for this opt-in system resides with the app maker. 
+* To simplify that last point as much as possible, all apps must acquire active and informed consent before collecting personal data.
+  - You cannot pre-select a consent checkbox or button, users must select all checkboxes or buttons manually.
+  - Apps cannot assume that if a user continues to use the app they are providing consent (a common practice in the United States). A phrase like "by creating an account, you agree to _company's_ conditions of use and privacy policy." would be an example of failing to meet the requirement of that GDPR article.
+* Users cannot be blocked from features of the app if they choose to not opt-in to data collection.
