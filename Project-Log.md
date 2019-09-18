@@ -49,3 +49,8 @@
 2. I will begin looking into "How to get started into implementing it on an android studio project". 
 3. Nothing is blocking me. 
 4. 15.6% chance of completion. 
+### Date: 09/18/19
+1. I created an image icon and looked at some software tools to make a prototype app. 
+2. I will begin modifying the image icon and start choosing a prototype tool and maybe start coming up ideas on layouts. 
+3. Nothing blocking me. 
+4. 31.2% chance of completing. 
