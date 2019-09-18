@@ -38,6 +38,11 @@
 2. I will begin research on Chat Formatting for Android.
 3. There is nothing blocking me.
 4. 75%.
+### Date: 09/18/2019
+1. I have started a wiki page with a few chat formatting approaches.
+2. I will go further in depth and list more pros and cons for various approaches.
+3. There is nothing blocking me.
+4. 65%.
 ## Nick Zolondek
 ### Date: 09/16/2019
 1. I had started researching about linters, mostly the science of "how it works". 
