@@ -32,6 +32,11 @@
 2. I will create a wiki page with instructions on how to write Unit Tests.
 3. No.
 4. 15.6%
+### Date: 09/18/2019
+1. I helped review Nick's app icon since last class meeting.
+2. I still will create a documentation page for using JUnit with Android Studio.
+3. No.
+4. 15.6%
 ## Nicholas La Belle
 ### Date: 09/16/2019
 1. I have not done anything beside picking User Stories.
