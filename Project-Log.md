@@ -68,4 +68,4 @@
 1. Since Last time, I had finished the app Icon and tested it on an emulator. I also started working on the app prototype. 
 2. I will plan on finishing the app prototype over the weekend. 
 3. Nothing is blocking me. 
-4. 
+4. 38.12628803%
