@@ -48,6 +48,11 @@
 2. I will go further in depth and list more pros and cons for various approaches.
 3. There is nothing blocking me.
 4. 65%.
+### Date: 09/20/2019
+1. I found another chat formatting and gui building option.
+2. I will put together some code examples in a seperate wiki page.
+3. There is nothing blocking me.
+4. 60%.
 ## Nick Zolondek
 ### Date: 09/16/2019
 1. I had started researching about linters, mostly the science of "how it works". 
