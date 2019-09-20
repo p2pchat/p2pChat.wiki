@@ -2,7 +2,8 @@
 ## Development Options
 1. Build Chat Format and UI from scratch (Hardmode).
 2. Use Flutter to set GUI with a theme with Formatting done from scratch (Midmode).
-3. Add Chat SDK Android to project which will handle the Frontend of the project(Easymode).
+3. Use preexisting open source xml file for GUI and write the formatting from scratch (Midmode).
+4. Add Chat SDK Android to project which will handle the Frontend of the project(Hardmode).
 
 ## Building Chat from scratch
 1. This would be the most difficult task because it would require writing every portion of the UI and determining which portions need to be Asynchronous.
@@ -13,6 +14,11 @@
 1. This option has the benefit of being more platform agnostic.
 2. For building a Chat application with Flutter you only require 4 dart files: [flutter build a chat app](https://medium.com/@peterekeneeze/flutter-build-a-chat-app-2630171f92f2)
 3. Integrating Flutter into an existing Android project can be done by following the steps in this link: [Flutter Integration](https://medium.com/@tpolansk/integrating-flutter-into-an-existing-app-part-one-flutter-with-submodules-9b633ff3cf10)
+
+## Using preexisting xml page
+1. This option has the advantage of not needing to build a xml file right away.
+2. It would use a Recycler view to organize a list of messages.
+3. A message is itself a view organized in horizontal linear.
 
 ## Using Chat SDK Android(CSA) for handling front end
 1. This an entire open source frontend for a project.
