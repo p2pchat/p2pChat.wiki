@@ -25,11 +25,6 @@
 2. I will continue researching the legal challenges and issues regarding a peer to peer application.
 3. Nothing is currently blocking me.
 4. 15.6%
-### Date: 09/20/2019
-1. I began reading the documentation on WI-FI direct and attempting to implement a prototype of the application
-2. I will continue to develop the prototype, and looking at [some github projects that accomplish similar goals](https://github.com/android/connectivity)
-3. Nothing is currently blocking me.
-4. 15.6%
 
 ## Austin Scott
 ### Date: 09/16/2019
@@ -41,6 +36,11 @@
 1. I helped review Nick's app icon since last class meeting.
 2. I still will create a documentation page for using JUnit with Android Studio.
 3. No.
+4. 15.6%
+### Date: 09/20/2019
+1. Since last class period I created some example tests to make sure I understand the process needed to add new tests.
+2. I still need to add a documentation page for adding new tests in Android Studio
+3. No
 4. 15.6%
 ## Nicholas La Belle
 ### Date: 09/16/2019
