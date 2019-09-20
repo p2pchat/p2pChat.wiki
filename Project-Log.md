@@ -25,6 +25,11 @@
 2. I will continue researching the legal challenges and issues regarding a peer to peer application.
 3. Nothing is currently blocking me.
 4. 15.6%
+### Date: 09/20/2019
+1. I began reading the documentation on WI-FI direct and attempting to implement a prototype of the application
+2. I will continue to develop the prototype, and looking at [some github projects that accomplish similar goals](https://github.com/android/connectivity)
+3. Nothing is currently blocking me.
+4. 15.6%
 
 ## Austin Scott
 ### Date: 09/16/2019
