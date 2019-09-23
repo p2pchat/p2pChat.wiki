@@ -42,6 +42,11 @@
 2. I still need to add a documentation page for adding new tests in Android Studio
 3. No
 4. 15.6%
+### Date: 09/20/2019
+1. I have been gathering information to put into the wiki for creating unit tests.
+2. I still need to add a documentation page for adding new tests in Android Studio
+3. No
+4. 15.6%
 ## Nicholas La Belle
 ### Date: 09/16/2019
 1. I have not done anything beside picking User Stories.
