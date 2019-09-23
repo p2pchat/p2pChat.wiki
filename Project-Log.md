@@ -58,6 +58,11 @@
 2. I will put together some code examples in a seperate wiki page.
 3. There is nothing blocking me.
 4. 60%.
+### Date: 09/23/2019
+1. I have found large amount of resource pages that I have bookmarked.
+2. I will transfer those resources to the wiki and provide the code examples by friday.
+3. There is nothing blocking me.
+4. 65%.
 ## Nick Zolondek
 ### Date: 09/16/2019
 1. I had started researching about linters, mostly the science of "how it works". 
