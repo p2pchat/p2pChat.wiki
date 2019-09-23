@@ -20,6 +20,7 @@
 2. It would use a Recycler view to organize a list of messages.
 3. A message is itself a view organized in horizontal linear.
 4. this is an example of a chat activity built using recycler view: [Recycler View](https://www.dev2qa.com/android-chat-app-example-using-recyclerview/)
+5. The Recycler View works well for visual elements
 
 ## Using Chat SDK Android(CSA) for handling front end
 1. This an entire open source frontend for a project.
