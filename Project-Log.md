@@ -25,6 +25,16 @@
 2. I will continue researching the legal challenges and issues regarding a peer to peer application.
 3. Nothing is currently blocking me.
 4. 15.6%
+### Date: 09/20/2019
+1. I finished researching the legal challenges and issues regarding a peer to peer application
+2. I will begin developing a prototype application.
+3. Nothing is currently blocking me.
+4. 15.6%
+### Date: 09/23/2019
+1. I've begun work on a prototype, and looking into different ways to implement the Peer-to-peer communication
+2. I will continue working on the prototype
+3. Nothing is currently blocking me.
+4. 10.0%
 
 ## Austin Scott
 ### Date: 09/16/2019
