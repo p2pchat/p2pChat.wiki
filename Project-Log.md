@@ -74,3 +74,8 @@
 2. I will plan on finishing the app prototype over the weekend. 
 3. Nothing is blocking me. 
 4. 38.12628803%
+### Date: 09/23/19
+1. Uploaded app icon into pull request. Currently mid-way through the app prototype. 
+2. I will hope to be able to finish the prototype. 
+3. Nothing is blocking me. 
+4. 38.12629%
