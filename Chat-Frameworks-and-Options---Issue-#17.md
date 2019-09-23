@@ -15,7 +15,7 @@
 2. For building a Chat application with Flutter you only require 4 dart files: [flutter build a chat app](https://medium.com/@peterekeneeze/flutter-build-a-chat-app-2630171f92f2)
 3. Integrating Flutter into an existing Android project can be done by following the steps in this link: [Flutter Integration](https://medium.com/@tpolansk/integrating-flutter-into-an-existing-app-part-one-flutter-with-submodules-9b633ff3cf10)
 
-## Using preexisting xml page
+## Using Preexisting XML Page
 1. This option has the advantage of not needing to build a xml file right away.
 2. It would use a Recycler view to organize a list of messages.
 3. A message is itself a view organized in horizontal linear.
