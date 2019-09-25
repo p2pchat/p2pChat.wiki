@@ -99,3 +99,8 @@
 2. I will hope to be able to finish the prototype. 
 3. Nothing is blocking me. 
 4. 38.12629%
+### Date: 09/25/19
+1. Researched deeply on the implementation of the linter. Got most of the layout done for the design protype.  
+2. For next time, I hope to be able to tweak up the prototype. Add setting options. 
+3. Nothing is blocking me. 
+4. 35.13%
