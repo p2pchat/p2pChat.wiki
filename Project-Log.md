@@ -106,6 +106,6 @@
 4. 38.12629%
 ### Date: 09/25/19
 1. Researched deeply on the implementation of the linter. Got most of the layout done for the design protype.  
-2. For next time, I hope to be able to tweak up the prototype. Add setting options. 
+2. For next time, I hope to be able to tweak up the prototype. Add setting options. I hope to be able to dig deeper into the implementation of the linter. 
 3. Nothing is blocking me. 
 4. 35.13%
