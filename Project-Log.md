@@ -35,6 +35,11 @@
 2. I will continue working on the prototype
 3. Nothing is currently blocking me.
 4. 10.0%
+### Date: 09/25/2019
+1. I've starting making a minimalist GUI for the prototype
+2. I will continue working on the prototype
+3. Nothing is currently blocking me.
+4. 5.0%
 
 ## Austin Scott
 ### Date: 09/16/2019
