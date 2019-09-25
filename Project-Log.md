@@ -62,6 +62,11 @@
 2. I still need to add a documentation page for adding new tests in Android Studio
 3. No
 4. 15.6%
+### Date: 09/25/2019
+1. Since last time I have added the Unit Testing documentation to the wiki.
+2. I will now start working on the UUID generation story in the sprint backlog.
+3. No
+4. 15.6%
 ## Nicholas La Belle
 ### Date: 09/16/2019
 1. I have not done anything beside picking User Stories.
