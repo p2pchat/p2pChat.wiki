@@ -88,6 +88,11 @@
 2. I will transfer those resources to the wiki and provide the code examples by friday.
 3. There is nothing blocking me.
 4. 65%.
+### Date: 09/27/2019
+1. I have focused primarily on Career Conference and since Monday.
+2. I will complete by chat format research.
+3. There is nothing blocking me.
+4. 50%.
 ## Nick Zolondek
 ### Date: 09/16/2019
 1. I had started researching about linters, mostly the science of "how it works". 
