@@ -18,5 +18,5 @@
 3. Should be: "AndroidStyle IDE". If not select the drop down menu and select "AndroidStyle IDE". 
 
 
-**Download**: Click Here
+**Download**: [Download Here](https://drive.google.com/open?id=1tnKgO2JlktirSpyyUs8SWWYAdTUhA1zD)
  
