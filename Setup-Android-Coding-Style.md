@@ -12,11 +12,10 @@
 7. Check "Current Scheme" and click "OK". 
 8. Done! 
 
-
-
-
-
-
+**Check**:
+1. File -> Settings -> Editor -> Code Style 
+2. Select drop down menu for scheme. 
+3. Should be: "AndroidStyle IDE". If not select the drop down menu and select "AndroidStyle IDE". 
 
 
 **Download**: Click Here
