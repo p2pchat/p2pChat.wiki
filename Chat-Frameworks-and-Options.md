@@ -26,3 +26,5 @@
 1. This an entire open source frontend for a project.
 2. In order to download CSA the steps are included in this link: [Adding CSA](https://github.com/chat-sdk/chat-sdk-android/#adding-the-chat-sdk-to-your-project)
 3. One issue with this approach would be that there is probably significant parts of the code that will have to removed or replaced because CSA is designed to work with a server through a network adaptor. 
+## Chat Example Prototype
+[ChatUI](https://github.com/Enderknight2016/ChatUI)
