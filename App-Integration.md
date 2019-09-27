@@ -1,7 +1,4 @@
 # App Integration
 
-## Google Photos
-
-## Social Media
-
-## Google Drive
+## Using Intents to interact with application.
+[Intent-Filters](https://developer.android.com/guide/components/intents-filters)
