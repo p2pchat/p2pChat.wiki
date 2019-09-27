@@ -114,3 +114,8 @@
 2. For next time, I hope to be able to tweak up the prototype. Add setting options. I hope to be able to dig deeper into the implementation of the linter. 
 3. Nothing is blocking me. 
 4. 35.13%
+### Date: 09/27/19
+1. Figured out how to install the google code style and started writing out the instrucions on a readme file. 
+2. For next time, I would like to collaborate what type of coding style and get the wiki page setup for the instructions. 
+3. Nothing is blocking me. 
+4. 33.1111111111111111111111111111111111111111111111111111119%
