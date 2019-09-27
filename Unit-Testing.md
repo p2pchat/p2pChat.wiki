@@ -1,6 +1,7 @@
 ## Writing Tests in Android Studio
 Android Studio has the [JUnit](https://junit.org/junit5/) testing framework built in. All unit tests are written inside of functions marked with the `@Test` attribute. Here is the example unit test that is included inside of the default Android Studio project: 
 ![default unit test](https://user-images.githubusercontent.com/12504656/65442509-e330e500-ddf1-11e9-89b4-064899fc3f91.PNG)
+
 Here are the bits of the above code snippet that are the most important:
   * The `@Test` attribute tells Android Studio that this function is a Unit Test. You must add the following declaration at the top of the source file to use this attribute: `import org.junit.Test;`
   * The call to the function `assertEquals()`. This is the function that performs the assertion. It receives two paramters and if they don't match the test fails. It can be used to compare an expected result to an actual result. You must add the following declaration to the top of the source file to use this attribute `import static org.junit.Assert.*;` Some [alternative assert calls](https://junit.org/junit4/javadoc/4.12/org/junit/Assert.html) that you may find useful are as follows:
