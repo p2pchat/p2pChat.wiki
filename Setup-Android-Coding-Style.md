@@ -1,0 +1,23 @@
+**Overview**: Everything is setup in a coding style file. The style is to immitate Allman brace style as closely as android studio allows.  
+
+**Version**: Android Studio 3.5
+
+**Instructions**: 
+1. Open Android Studio
+2. File -> Settings -> Editor -> Code Style
+3. In the line of Scheme. Select the Gear icon(Show Scheme Actions). 
+4. Import Scheme. 
+5. Select the location the file has been download.
+6. Select "Ok" 
+7. Check "Current Scheme" and click "OK". 
+8. Done! 
+
+
+
+
+
+
+
+
+**Download**: Click Here
+ 
