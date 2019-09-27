@@ -67,6 +67,11 @@
 2. I will now start working on the UUID generation story in the sprint backlog.
 3. No
 4. 15.6%
+### Date: 09/27/2019
+1. I've started working on generating a UUID for each unique installation.
+2. I will continue working on researching how to generate UUIDs.
+3. No.
+4. 50%
 ## Nicholas La Belle
 ### Date: 09/16/2019
 1. I have not done anything beside picking User Stories.
