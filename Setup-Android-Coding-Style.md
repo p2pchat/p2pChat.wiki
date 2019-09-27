@@ -1,6 +1,11 @@
-**Overview**: Everything is setup in a coding style file. The style is to immitate Allman brace style as closely as android studio allows.  
+**Overview**: Everything is setup in a coding style file. The style is to imitate Allman brace style as closely as android studio allows. This will not show error messages, but reformat the code into the coding standard. 
 
 **Version**: Android Studio 3.5
+
+**How to execute:** 
+Note: This action will reformat code. 
+     1 way: ctrl + alt + l 
+     2 way: code -> Reformat Code
 
 **Instructions**: 
 1. Open Android Studio
