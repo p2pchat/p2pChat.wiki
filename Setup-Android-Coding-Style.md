@@ -2,8 +2,7 @@
 
 **Version**: Android Studio 3.5
 
-**How to execute:** 
-\nNote: This action will reformat code. 
+**How to execute:** This action will reformat code. 
      1. ctrl + alt + l 
      2. code -> Reformat Code
 
