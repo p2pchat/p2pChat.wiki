@@ -232,6 +232,133 @@ public class WiFiDirectBroadcastReceiver extends BroadcastReceiver {
     }
 }
 ```
-## Implementing the WiFiDirectActivity Helper class
-### Note: Implementation not complete.
-There are two stages not complete, this is a semi-live document. It will need to be documented as we learn more in this project, but this guide is also just not complete yet. We don't have a complete starting point.
+## Implementing the WiFiDirectActivity Child class
+Create your activity, and have it extend the abstract class that you made earlier.
+```
+public class MainActivity extends WiFiDirectActivity
+```
+### Starting with onCreate()
+So, here we can see the advantages of building the abstract class. The onCreate in the abstract class handled the broadcast receiver, intent filtering, and other one-time details for us. So, the only thing that we need to do in the child class is call the super method and handle the GUI. There is one exception to this rule. You need to have a call to discoverPeers somewhere in this method. In this case we put it inside a button. If discoverPeers is not called, we can't look for people to connect to.
+```
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        // Get references to the GUI objects (dependent on your GUI, you could also use data binding)
+        peerListLayout = findViewById(R.id.peerListLayout);
+        refreshButton = findViewById(R.id.refresh_button);
+
+        // Create a listener which will ask for a new list of peers
+        refreshButton.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                discoverPeers();
+            }
+        });
+    } // end of onCreate
+```
+
+### Implementing required methods
+The abstract class required three methods from all children, discoverPeers(), displayPeers(), and connectToDevice(). The reason we need these in the child classes is that they should interact with the GUI to provide the user with information. The more astute of you will notice that these three methods chain together in an order of events. So it really makes sense to implement these methods in order so that you have a better grasp of the order of events at runtime.
+
+Let's take a look at discoverPeers(). There is really only two steps to discoverPeers(), using the WiFiP2pManager to handle peer discovery, and implementing the callback. There is only one way to use the WiFiP2pManager, and that is with WiFiP2pManager.discoverPeers(). So, the more important detail is the callback. The callback has two methods that are required, onSuccess() and onFailure(int reasonCode). You'll see that callback behavior often with the WiFiP2pManager. onSuccess only lets you know that peer discovery completed without error. It doesn't let us know what peers were discovered. That is handled in the broadcast receiver we implemented earlier. In the example below, we just log the success. Though it would also be appropriate to make a Toast for the user. onFailure() is a little more complicated because it has input, the reason for failure. The switch case handles all cases [documented in the WiFiP2pManager class](https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager), so it would be a good idea to copy the structure directly. Though you could also use a toast as opposed to logging here too.
+```
+    public void discoverPeers() {
+        // Discover a list of peers we can interact with
+        manager.discoverPeers(channel, new WifiP2pManager.ActionListener() {
+            @Override
+            public void onSuccess() {
+                // Only notifies that the discovery process completed.
+                // does not provide information about the discovered peers.
+                // a WIFI_P2P_PEERS_CHANGED_ACTION intent is broad-casted if
+                // we were successful, see WiFiDirectBroadcastManager for state change code.
+                Log.i("MainActivity", "Peer Discovery reports success");
+            }
+
+            @Override
+            public void onFailure(int reasonCode) {
+                // Turn the error code into a human readable message.
+                // Other error handling may occur in this code.
+                String errorType;
+                switch (reasonCode) {
+                    case WifiP2pManager.ERROR:
+                        errorType = "Operation Failed due to an internal error.";
+                        break;
+                    case WifiP2pManager.P2P_UNSUPPORTED:
+                        errorType = "Operation failed because Peer to Peer connections are not supported on this device.";
+                        break;
+                    case WifiP2pManager.BUSY:
+                        errorType = "Operation failed because the framework is busy and is unable to service the request.";
+                        break;
+                    case WifiP2pManager.NO_SERVICE_REQUESTS:
+                        errorType = "Operation failed because no service channel requests were added.";
+                        break;
+                    default:
+                        errorType = "Operation failed due to an unknown error. Reason Code: " + reasonCode;
+                        break;
+                }
+                // log the error with a description of what went wrong.
+                Log.e("MainActivity","Peer Discovery Failure. Error: " + errorType);
+            }
+        });
+    }
+```
+displayPeers is called in the WiFiDirectBroadcastReceiver that we implemented earlier. The existence of this particular function is why we needed to create our own subclass of activity. So, all it does is takes the list of all peer devices discovered and displays all of their information. Now, if I were to implement this again, I would not use .toString() because there is a lot of information. I'd make a summary of the device information, and then show all information after the user asks for it. This is just example code.
+```
+    @Override
+    public void displayPeers(WifiP2pDeviceList wifiP2pDeviceList) {
+        // Take the list of P2P devices and display relevant information on the screen
+
+        // Parse the device list and put their details as textViews
+        peers = wifiP2pDeviceList.getDeviceList().toArray(new WifiP2pDevice[0]);
+
+        // Log some information for sanity check
+        Log.i("MainActivity","Size of peer list: " + peers.length);
+        // Clear the old peer list
+        peerListLayout.removeAllViews();
+        // create a new peer list
+        int idTracker = 0;
+
+        for (WifiP2pDevice device : peers) {
+            // create a TextView for the WiFiP2p device
+            TextView label = new TextView(this);
+            label.setText(device.toString());
+            label.setId(idTracker++);
+            label.setClickable(true);
+            label.setLayoutParams(new LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT
+            ));
+            // add an onClickListener
+            label.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View view) {
+                    connectToDevice(peers[view.getId()]);
+                }
+            });
+            // add the TextView to the view
+            peerListLayout.addView(label);
+        }
+    }
+```
+connectToDevice() takes one of the devices selected from the peer list displayed in the previous method. Using WiFiP2pManager has the exact same requirements every time. How you handle the callback methods is up to you.
+```
+    protected void connectToDevice(WifiP2pDevice device)
+    {
+        WifiP2pConfig config = new WifiP2pConfig();
+        config.deviceAddress = device.deviceAddress;
+        manager.connect(channel, config, new WifiP2pManager.ActionListener() {
+
+            @Override
+            public void onSuccess() {
+                Log.i("MainActivity", "System reports successful connection");
+            }
+
+            @Override
+            public void onFailure(int reason) {
+                Log.e("MainActivity","Connection failure. Reason: " + reason);
+            }
+        });
+    }
+```
