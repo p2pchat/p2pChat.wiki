@@ -1,5 +1,5 @@
 # Table of Contents
-[asdfjkl;](#Where-to-go-from-here?)
+[asdfjkl;](#where-to-go-from-here?)
 
 # Configuring the device to be WiFi Direct Enabled
 This will vary by device and by Android version, but to start, enter the settings application. First, click on "connections" and then on WiFi. This will bring you to the screen where you can select WiFi networks. Somewhere in that screen should be a button that reads "Wi-Fi Direct" tapping on that will allow you to see if your WiFi direct is enabled, and what devices you can connect to. This is necessary for the application to work. If your device does not have WiFi Direct settings, then you might not be able to run this application.
