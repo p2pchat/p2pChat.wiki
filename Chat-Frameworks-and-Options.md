@@ -1,4 +1,4 @@
-# Chat Frameworks and Options - Issue #17
+# Chat Frameworks and Options
 ## Development Options
 1. Build Chat Format and UI from scratch (Hardmode).
 2. Use Flutter to set GUI with a theme with Formatting done from scratch (Midmode).
