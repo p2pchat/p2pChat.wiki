@@ -25,7 +25,7 @@
 
 **Download**: [Download Here](https://drive.google.com/open?id=1tnKgO2JlktirSpyyUs8SWWYAdTUhA1zD)
 
-Create the coding style.
+**Create the coding style:** (3 steps)
 1. Open Notepad or Notepad++. 
 2. Copy the following Code 
 
