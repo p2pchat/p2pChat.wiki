@@ -1,5 +1,14 @@
+# Table of Contents
+[asdfjkl;](#Where-to-go-from-here?)
+
 # Configuring the device to be WiFi Direct Enabled
-This will vary by device and by Android version, but to start, enter the settings application. First, click on "connections" and then on WiFi. This will bring you to the screen where you can select WiFi networks. Somewhere in that screen should be a button that reads "Wi-Fi Direct" tapping on that will allow you to see if your WiFi direct is enabled, and what devices you can connect to. This is necessary for the application to work.
+This will vary by device and by Android version, but to start, enter the settings application. First, click on "connections" and then on WiFi. This will bring you to the screen where you can select WiFi networks. Somewhere in that screen should be a button that reads "Wi-Fi Direct" tapping on that will allow you to see if your WiFi direct is enabled, and what devices you can connect to. This is necessary for the application to work. If your device does not have WiFi Direct settings, then you might not be able to run this application.
+
+## Limitations of WiFi Direct
+Because Apple doesn't play nice, WiFi Direct only works between android devices, and apple devices, but not between each other. While windows 10 machines can use WiFi Direct to communicate in a fashion similar to this app, we are not sure if we can use WiFi direct in this fashion between a windows 10 machine and an android device. 
+
+## Data formats for communication
+Communication between devices is done in a data stream. As such, we can send data in any format that we want, provided that the format is agreed upon between the two devices beforehand (handled by the app). So, we could create our own classes, or send well known data types like JPG or PNG. 
 
 # Making the application use WiFi direct
 These next steps come from [this guide from the Android developers site](https://developer.android.com/guide/topics/connectivity/wifip2p), so if you would prefer to follow that guide, you can do so. This guide is going to simplify things a bit and be a fair amount more explicit in how we will implement WiFi direct in this application only in Java. Also, there were some things that the android guide is out of date about, that this guide (prototype developed in September of 2019) will be more up-to-date.
@@ -362,3 +371,11 @@ connectToDevice() takes one of the devices selected from the peer list displayed
         });
     }
 ```
+
+## Where to go from here?
+So, at this point, you have an application that can find peers, select a peer, and connect to said peer. What is missing however, is what happens after that. In the [original guide](https://developer.android.com/guide/topics/connectivity/wifip2p) they made an application that could only transfer .jpg files. This is very limited, so how you handle data packets and files is going to be entirely dependent on the application.
+However you send that data, you are going to do so in this process:
+1. Create a [ServerSocket](https://developer.android.com/reference/java/net/ServerSocket). This socket waits for a connection from a client on a specified port and blocks until it happens, so do this in a background thread.
+2. Create a client [Socket](https://developer.android.com/reference/java/net/Socket). The client uses the IP address and port of the server socket to connect to the server device.
+3. Send data from the client to the server. When the client socket successfully connects to the server socket, you can send data from the client to the server with byte streams.
+4.The server socket waits for a client connection (with the accept() method). This call blocks until a client connects, so call this is another thread. When a connection happens, the server device can receive the data from the client. Carry out any actions with this data, such as saving it to a file or presenting it to the user.
