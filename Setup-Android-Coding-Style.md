@@ -29,6 +29,7 @@ Create the coding style.
 1. Open Notepad or Notepad++. 
 2. Copy the following Code 
 
+```
 <code_scheme name="AndroidStyle" version="173">
   <option name="WRAP_WHEN_TYPING_REACHES_RIGHT_MARGIN" value="true" />
   <JavaCodeStyleSettings>
@@ -337,6 +338,7 @@ Create the coding style.
     </arrangement>
   </codeStyleSettings>
 </code_scheme>
+```
 
 3. Save as "AndroidStyle.xml"
 4. Done
