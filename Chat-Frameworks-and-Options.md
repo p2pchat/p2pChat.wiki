@@ -1,7 +1,7 @@
 # Chat Frameworks and Options
 ## Development Options
 1. Build Chat Format and UI from scratch(Hardmode).
-2. Use Flutter to set GUI with a theme with Formatting done from scratch (Midmode).
+2. Use Flutter to set GUI with a theme with Formatting done from scratch (Hardmode).
 3. Use preexisting open source xml file for GUI and write the formatting from scratch (Midmode).
 4. Add Chat SDK Android to project which will handle the Frontend of the project(Hardmode).
 
@@ -9,6 +9,7 @@
 1. This would be the most difficult task because it would require writing every portion of the UI and determining which portions need to be Asynchronous.
 2. I would not recommend this option. 
 3. Here is an example basic program from scratch: [simple-chat-application](https://trinitytuts.com/simple-chat-application-using-listview-in-android/)
+4. This option uses a ListView which has the problem of increased loading time.
 
 ## Option 2: Using Flutter to Set GUI and do the formatting from scratch
 1. This option has the benefit of being more platform agnostic.
