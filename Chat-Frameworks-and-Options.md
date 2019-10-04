@@ -1,10 +1,9 @@
 # Chat Frameworks and Options
 ## Development Options
 ### Option 1: ListView approach
-1. This would be the most difficult task because it would require writing every portion of the UI and determining which portions need to be Asynchronous.
-2. I would not recommend this option. 
-3. Here is an example basic program from scratch: [simple-chat-application](https://trinitytuts.com/simple-chat-application-using-listview-in-android/)
-4. This option uses a ListView which has the problem of increased loading time.
+1. I would not recommend this option. 
+2. Here is an example basic program from scratch: [simple-chat-application](https://trinitytuts.com/simple-chat-application-using-listview-in-android/)
+3. This option uses a ListView which has the problem of increased loading time.
 
 ### Option 2: Using Flutter to build a WebGui.
 1. This option has the benefit of being more platform agnostic.
@@ -12,11 +11,10 @@
 3. Integrating Flutter into an existing Android project can be done by following the steps in this link: [Flutter Integration](https://medium.com/@tpolansk/integrating-flutter-into-an-existing-app-part-one-flutter-with-submodules-9b633ff3cf10)
 
 ### Option 3: RecyclerView Approach
-1. This option has the advantage of not needing to build a xml file right away.
-2. It would use a Recycler view to organize a list of messages.
-3. A message is itself a view organized in horizontal linear.
-4. this is an example of a chat activity built using recycler view: [Recycler View](https://www.dev2qa.com/android-chat-app-example-using-recyclerview/)
-5. The Recycler View works well for visual elements
+1. It would use a Recycler view to organize a list of messages.
+2. A message is itself a view organized in horizontal linear.
+3. this is an example of a chat activity built using recycler view: [Recycler View](https://www.dev2qa.com/android-chat-app-example-using-recyclerview/)
+4. The Recycler View has the benefit of not loading everything into video memory at once.
 
 ### Option 4: Using Chat SDK Android(CSA) to build project based on Open Source
 1. This an entire open source frontend for a project.
