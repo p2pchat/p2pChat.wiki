@@ -1,3 +1,5 @@
+### This log has been cancelled, as we are using only undocumented standup meetings from this point on.
+
 # Questions to be asked in every log:
 1. What did you work on since the last class?
 2. What will you work on before the next class?
