@@ -24,9 +24,9 @@
 
 ## Winner based on Option 3: Chat Example Prototype
 This prototype is based on a Recycler View and has a basic model view and adapter setup. Using this prototype as basis is our best solution based on my research. All the other options require to much work and usually contain outdated code.
-[ChatUI](https://github.com/Enderknight2016/ChatUI)
-* The ChatUI handles data via a View Model Presenter setup. 
-* ChatAppMsgDTO contains a basic model which has a message type and message content additional items can be easily added. The model is independent but necessary to make the chat work:[DTO](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/ChatAppMsgDTO.java)
-* ChatAppMsgAdapter contains the presenter and handles the recyclerView list and its objects:[A](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/ChatAppMsgAdapter.java)
-* ChatAppMsgViewHolder contains and instantiates each individual message view:[VH](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/ChatAppMsgViewHolder.java) 
-* While the MainActivity handles the rest of the View:[MA](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/MainActivity.java) 
+
+* The [ChatUI](https://github.com/Enderknight2016/ChatUI) handles data via a View Model Presenter setup. 
+* [ChatAppMsgDTO](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/ChatAppMsgDTO.java) contains a basic model which has a message type and message content additional items can be easily added. The model is independent but necessary to make the chat work.
+* [ChatAppMsgAdapter](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/ChatAppMsgAdapter.java) contains the presenter and handles the recyclerView list and its objects.
+* [ChatAppMsgViewHolder](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/ChatAppMsgViewHolder.java) contains and instantiates each individual message view. 
+* While the [MainActivity](https://github.com/Enderknight2016/ChatUI/blob/master/app/src/main/java/com/example/chatui/MainActivity.java) handles the rest of the View. 
