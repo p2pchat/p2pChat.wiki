@@ -2,7 +2,7 @@
 ## Development Options
 ### Option 1: ListView approach
 1. I would not recommend this option. 
-2. Here is an example basic program from scratch: [simple-chat-application](https://trinitytuts.com/simple-chat-application-using-listview-in-android/)
+2. Here is an example basic program with a listview: [simple-chat-application](https://trinitytuts.com/simple-chat-application-using-listview-in-android/)
 3. This option uses a ListView which has the problem of increased loading time.
 
 ### Option 2: Using Flutter to build a WebGui.
