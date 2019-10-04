@@ -31,3 +31,7 @@
 ## Winner based on Option 3: Chat Example Prototype
 This prototype is based on a Recycler View and has a basic model view and adapter setup. Using this prototype as basis is our best solution based on my research. All the other options require to much work and usually contain outdated code.
 [ChatUI](https://github.com/Enderknight2016/ChatUI)
+* The ChatUI handles data via a View Model Presenter setup. 
+* ChatAppMsgDTO contains a basic model which has a message type and message content additional items can be easily added. The model is independent but necessary to make the chat work.
+* ChatAppMsgAdapter contains the presenter and handles the recyclerView list and its objects.
+* ChatAppMsgViewHolder contains and instantiates each individual message view. While the MainActivity handles the rest of the View. 
