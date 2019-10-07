@@ -51,7 +51,6 @@ Hours: 13
 Acceptance criteria:
 - have a list of potential applications we can integrate with, elaborating on how we would integrate with each
 - a page is in the wiki describing how we can integrate our app with the android OS, including links to the documentation where the research was gathered.
-- a separate page in the wiki documenting the list of integration candidates
 
 # Nick Zolondek
 ### [As a programmer, we need a UI design prototype so we can agree on how the app will look and feel before implementation](https://github.com/p2pchat/p2pChat/issues/2)
