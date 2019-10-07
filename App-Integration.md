@@ -42,7 +42,58 @@
 ```
 
 ### How to receive data via intents:[Receiving](https://developer.android.com/training/sharing/receive)
-* Receiving data is handled via a Chooser Target Service. Once the Chooser Target Service hands the data to your app. You as the apps programmer are responsible for providing storage and variables to hold the data. The Chooser Target Service launches an app and runs its Sending for the datatypes listed in the manifest.
+* Receiving data is handled via a Chooser Target Service. Once the Chooser Target Service hands the data to your app. You as the apps programmer are responsible for providing storage and variables to hold the data. The Chooser Target Service launches an app and runs it for the datatypes listed in the manifest. The Chooser Target Service allows for other apps to access your app to send it data. The Share Action Provider handles receiving by giving a list of compatible application that can be opened to get the wanted data here is example button that asks for barcode data or Strings or Images:
+```
+// Process button clicks
+    @Override
+    public void onClick(View v) {
+
+        switch (v.getId()) {
+
+            // For button 1, share string data
+            case R.id.button01:
+                isBarcodeScan = false;
+                // Launch the text share intent and associate it with the ShareActionProvider
+                Intent share = shareText(inputText.getText().toString());
+                Log.i(TAG, "intent=" + share.toString());
+                shareActionProvider.setShareIntent(share);
+
+                // Force the soft keyboard closed so following Toast instructions easy to see
+                InputMethodManager inputManager = (InputMethodManager)
+                        getSystemService(Context.INPUT_METHOD_SERVICE);
+                inputManager.hideSoftInputFromWindow(v.getWindowToken(),
+                        InputMethodManager.HIDE_NOT_ALWAYS);
+
+                // Display Toast with instructions
+                Toast.makeText(this, getString(R.string.toaster),
+                        Toast.LENGTH_LONG).show();
+                break;
+
+            // For button 2, share barcode data
+            case R.id.button02:
+                isBarcodeScan = true;
+                shareActionProvider.setShareIntent(shareBarcode());
+                break;
+
+            // For button 3, pick an image from gallery or other sources and share
+            case R.id.button03:
+                Intent j = new Intent(this, PickAnImage.class);
+                startActivity(j);
+                break;
+
+            // For browserButton, test the shared custom browser MyLittleBrowser.  If
+            // no preferred browser has been set, this should display a list of
+            // apps registered to display webpages, including MyLittleBrowser.  Choosing
+            // MyLittleBrowser should display the url given below in MyLittleBrowser.
+
+            case R.id.browserButton:
+                String url = "http://developers.google.com";
+                Intent k = new Intent(Intent.ACTION_VIEW);
+                k.setData(Uri.parse(url));
+                startActivity(k);
+                break;
+        }
+```
 ### How to send data via intents:[Sending](https://developer.android.com/training/sharing/send)
 * In order to send data one need to have an intent set to send data in the manifest and use Chooser Target and Share Action Provider to send the data to any app that can receive the data and Share Action Provider by default will produce a list of all compatible applications. This is an example of picking an image and sending via intents: 
 ```
