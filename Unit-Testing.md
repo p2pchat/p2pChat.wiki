@@ -11,7 +11,7 @@ Here are the bits of the above code snippet that are the most important:
     * If you want to run all of the tests in the project you can right-click on the unit testing project in the Project Explorer and then select ![run-all-tests](https://user-images.githubusercontent.com/12504656/65444018-cfd34900-ddf4-11e9-9539-d96123848232.PNG) 
 ### Adding new tests
 Adding tests for an existing method or class could not be easier. Simply move the cursor over the method/class that the unit test should be created for and then press **ctrl+shift+t**. An on-screen wizard will appear to help you create the necessary files for the unit test. Assertions are also easy to write because they all begin with `assertThat(something).` so once you type that Android Studio will give you autocomplete options from which you can choose to finish the statement. 
-Test code should follow standard code style guidelines as outlined [here](https://github.com/p2pchat/p2pChat/wiki/Setup-Android-Coding-Style).
+Test code should follow standard code style guidelines as outlined [in our wiki page](https://github.com/p2pchat/p2pChat/wiki/Setup-Android-Coding-Style).
 
 ### Continuous Integration
 This project has been configured for Continuous Integration with [Circle-CI](https://circleci.com/). The project must be able to be compiled and all unit tests must pass before branches may be merged into master. 
