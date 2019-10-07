@@ -58,5 +58,5 @@
 * Facebook Messenger
 * Any application with the correct Receiving or Sending Intent.
 ### Resources for Intent implementation
-1. [Sharing Intents](http://eagle.phys.utk.edu/guidry/android/sharingIntents.html)provides example code
+1. [Sharing Intents](http://eagle.phys.utk.edu/guidry/android/sharingIntents.html) provides example code
 2. [Google Intent Documentation](https://developer.android.com/guide/components/intents-filters)
