@@ -16,7 +16,7 @@ Test code should follow standard code style guidelines as outlined [in our wiki 
 ### Continuous Integration
 This project has been configured for Continuous Integration with [Circle-CI](https://circleci.com/). The project must be able to be compiled and all unit tests must pass before branches may be merged into master. 
 ## UI Testing
-Testing functions individually with unit testing is not enough to unsure that functions work well together or that the project has been configured correctly. That is where UI testing comes in. We will be using [Espresso](https://developer.android.com/training/testing/espresso). Espresso simulates user input events such as tapping on buttons or swiping the screen. Code for UI tests can be found inside of the androidTest sub project. Below is an example Espresso UI test that checks if the text "Hello World!" is displayed on the screen. 
+Testing functions individually with unit testing is not enough to ensure that functions work well together or that the project has been configured correctly. That is where UI testing comes in. We will be using [Espresso](https://developer.android.com/training/testing/espresso). Espresso simulates user input events such as tapping on buttons or swiping the screen. Code for UI tests can be found inside of the androidTest sub project. Below is an example Espresso UI test that checks if the text "Hello World!" is displayed on the screen. 
 
 ![UITestExample](https://user-images.githubusercontent.com/12504656/66328235-dcc26300-e8f1-11e9-8faf-001e784a78e2.PNG)
 
@@ -28,9 +28,6 @@ Here are some of the important items from the above code:
   * All Espresso UI testing classes must start with the `@RunWith(AndroidJUnit4.class)`
   * Inside of the body of the UI testing class you must specify the class of the main activity. This is done with the snippet: `@Rule ActivityTestRule<MainActivity> activityRule = new ActivityTestRule<>(MainActivity.class);`
   * UI tests usually return void and are always attributed with `@Test`. 
-
-### Espresso Documentation
-Espresso's documentation can be found [here](https://developer.android.com/training/testing/espresso).
 
 ### Project Configuration Files
 App `build.gradle`:
