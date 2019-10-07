@@ -1,6 +1,6 @@
 # App Integration
 
-## Using Intents to interact with an application.
+
 ### [Intent-Filters](https://developer.android.com/guide/components/intents-filters) Implicit Intents are what one needs to use in order to send photos in between apps using an intent receiver.
 * [Intent filters](https://github.com/Enderknight2016/android-DirectShare/blob/master/Application/src/main/AndroidManifest.xml) determine what data you can send and receive from other applications within android. Apps such as facebook and Google Photos contain data such as text and images. Intents that are Implicit allow any app which can send data of the type listed in the manifest to send it.
 ### How to receive data via intents:[Receiving](https://developer.android.com/training/sharing/receive)
