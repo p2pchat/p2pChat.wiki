@@ -2,7 +2,7 @@
 ### Intent-Filters
 * Implicit Intents are what one needs to use in order to send photos in between apps using an intent receiver.
 * Intent filters determine what data you can send and receive from other applications within android. Apps such as facebook and Google Photos contain data such as text and images. Intents that are Implicit allow any app which can send data of the type listed in the manifest to send it. Here is an Example Manifest using intent filters implicitly:
-<?xml version="1.0" encoding="utf-8"?>
+><?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="<YourNamespace>.sharingintents">
     
@@ -36,7 +36,7 @@
         </activity>
     </application>
 
-</manifest>
+</manifest><
 
 ### How to receive data via intents:[Receiving](https://developer.android.com/training/sharing/receive)
 * Receiving data is handled via a Chooser Target Service. Once the Chooser Target Service hands the data to your app. You as the apps programmer are responsible for providing storage and variables to hold the data. The Chooser Target Service launches an app and runs its Sending for the datatypes listed in the manifest.
