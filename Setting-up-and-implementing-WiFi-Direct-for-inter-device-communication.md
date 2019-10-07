@@ -38,7 +38,7 @@ The first step is declaring necessary permissions in the android manifest. In ad
 ## Add some helper classes to make your life easier
 ### WiFi-Direct Activity abstract class
 There are some requirements for our activity if it wants to use WiFi direct that aren't available in the standard Activity class. Therefore we need to create our own. To make this functionality available across multiple activities, our activities will inherit from this class. However, some of this functionality will be tied to the GUI, so it will be abstract, so GUI methods are handled case-by-case.
-- First, make it implement the WiFiP2pManager.ChannelListener interface, which will make the activity respond when the channel disconnects.
+- First, make it implement the [WiFiP2pManager.ChannelListener](https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager.ChannelListener) interface, which will make the activity respond when the channel disconnects.
 - Second, add some essential class member variables:
   - The WiFiDirectBroadcastReciever is a custom class we create below. They are dependent on each other.
 ```
@@ -56,7 +56,7 @@ There are some requirements for our activity if it wants to use WiFi direct that
     public void setP2pEnabled(boolean enabled) { this.p2pEnabled = enabled; }
     public boolean isP2pEnabled() { return p2pEnabled; }
 ```
-- Third, setup some basic Lifecycle functions which will handle your recievers, as long as child classes call super() anytime they override these methods, they will be save. 
+- Third, setup some basic [Lifecycle](https://developer.android.com/reference/android/arch/lifecycle/Lifecycle) functions which will handle your recievers, as long as child classes call super() anytime they override these methods, they will be save. 
 ```
     /** register the BroadcastReceiver with the intent values to be matched */
     @Override
@@ -282,7 +282,7 @@ So, here we can see the advantages of building the abstract class. The onCreate 
 ### Implementing required methods
 The abstract class required three methods from all children, discoverPeers(), displayPeers(), and connectToDevice(). The reason we need these in the child classes is that they should interact with the GUI to provide the user with information. The more astute of you will notice that these three methods chain together in an order of events. So it really makes sense to implement these methods in order so that you have a better grasp of the order of events at runtime.
 
-Let's take a look at discoverPeers(). There is really only two steps to discoverPeers(), using the WiFiP2pManager to handle peer discovery, and implementing the callback. There is only one way to use the WiFiP2pManager, and that is with WiFiP2pManager.discoverPeers(). So, the more important detail is the callback. The callback has two methods that are required, onSuccess() and onFailure(int reasonCode). You'll see that callback behavior often with the WiFiP2pManager. onSuccess only lets you know that peer discovery completed without error. It doesn't let us know what peers were discovered. That is handled in the broadcast receiver we implemented earlier. In the example below, we just log the success. Though it would also be appropriate to make a Toast for the user. onFailure() is a little more complicated because it has input, the reason for failure. The switch case handles all cases [documented in the WiFiP2pManager class](https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager), so it would be a good idea to copy the structure directly. Though you could also use a toast as opposed to logging here too.
+Let's take a look at discoverPeers(). There is really only two steps to discoverPeers(), using the [WiFiP2pManager](https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager) to handle peer discovery, and implementing the callback. There is only one way to use the WiFiP2pManager, and that is with WiFiP2pManager.discoverPeers(). So, the more important detail is the callback. The callback has two methods that are required, onSuccess() and onFailure(int reasonCode). You'll see that callback behavior often with the WiFiP2pManager. onSuccess only lets you know that peer discovery completed without error. It doesn't let us know what peers were discovered. That is handled in the broadcast receiver we implemented earlier. In the example below, we just log the success. Though it would also be appropriate to make a Toast for the user. onFailure() is a little more complicated because it has input, the reason for failure. The switch case handles all cases [documented in the WiFiP2pManager class](https://developer.android.com/reference/android/net/wifi/p2p/WifiP2pManager), so it would be a good idea to copy the structure directly. Though you could also use a toast as opposed to logging here too.
 ```
     public void discoverPeers() {
         // Discover a list of peers we can interact with
