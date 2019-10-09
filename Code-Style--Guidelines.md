@@ -10,3 +10,4 @@ General Guidelines:
 7. Generic method and variable names: 1 st letter: a-z, 2nd letter: a-z and 0-9, anything letters, and numbers. 
 8. If a variable is a constant, must be declared as a constant. 
 9. Always need braces for statements. 
+10. Must include package-info.java. 
