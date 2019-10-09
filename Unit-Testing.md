@@ -15,6 +15,16 @@ Test code should follow standard code style guidelines as outlined [in our wiki 
 
 ### Continuous Integration
 This project has been configured for Continuous Integration with [Circle-CI](https://circleci.com/). The project must be able to be compiled and all unit tests must pass before branches may be merged into master. 
+
+![1](https://user-images.githubusercontent.com/12504656/66494318-12478780-ea7d-11e9-9e6d-873ebd4a26b5.PNG)
+
+![2](https://user-images.githubusercontent.com/12504656/66494349-1ffd0d00-ea7d-11e9-8034-aa2548d84b8d.PNG)
+
+![3](https://user-images.githubusercontent.com/12504656/66494361-268b8480-ea7d-11e9-920e-317a623f189a.PNG)
+
+![4](https://user-images.githubusercontent.com/12504656/66494375-2be8cf00-ea7d-11e9-934a-2988145118cf.PNG)
+
+
 ## UI Testing
 Testing functions individually with unit testing is not enough to ensure that functions work well together or that the project has been configured correctly. That is where UI testing comes in. We will be using [Espresso](https://developer.android.com/training/testing/espresso). Espresso simulates user input events such as tapping on buttons or swiping the screen. Code for UI tests can be found inside of the androidTest sub project. Below is an example Espresso UI test that checks if the text "Hello World!" is displayed on the screen. 
 
