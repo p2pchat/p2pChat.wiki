@@ -11,6 +11,8 @@ Installing the plugin:
 3. Add the "+" on the side of the "configuration File" 
 4. In description box, type "CheckStyle"
 5. Use a local Checkstyle file and select the file from your file hierarchy. 
+6. Check "Treat Checkstyle errors as warnings"
+7. Apply and then Ok. 
 
 
 File Code: 
