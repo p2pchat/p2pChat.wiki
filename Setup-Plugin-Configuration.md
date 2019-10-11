@@ -18,7 +18,9 @@ Installing the plugin:
 File Code: 
 Download Here: [Download](https://drive.google.com/file/d/1W9_XVWzqnfieAV9XrkZWCYXXl4GV9NX7/view?usp=sharing)
 
-Backup Only: If download button does not exist. Then open notepad++ and copy the following code into the text editor. 
+Backup Only: If download button does not exist. Then open notepad++ and copy the following code into the text editor.
+Save as an ".xml" file.
+ 
 <?xml version="1.0"?>
 <!DOCTYPE module PUBLIC
           "-//Checkstyle//DTD Checkstyle Configuration 1.3//EN"
