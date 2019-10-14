@@ -4,7 +4,7 @@
 
 **How to execute:** This action will reformat code. There are 2 ways you can do this.
 1. **Windows:** _ctrl + alt + l_ \
-   **Mac:** Command + Option + l
+   **Mac:** _Command + Option + l_
 2. code -> Reformat Code
      
 
