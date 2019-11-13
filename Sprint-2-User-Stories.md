@@ -1,5 +1,5 @@
 # Evan Vander Hoeven
-### [As a connector, I need a home page fr the application that can discover peers and start a chat so that I can move to the rest of the application.](https://github.com/p2pchat/p2pChat/issues/39)
+### [As a connector, I need a home page for the application that can discover peers and start a chat so that I can move to the rest of the application.](https://github.com/p2pchat/p2pChat/issues/39)
 Hours: 21
 
 Acceptance Criteria:
