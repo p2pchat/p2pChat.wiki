@@ -16,6 +16,6 @@ All interactions with the model should performed through View Model. These inter
   * `deletePeer(String macAddress)` Deletes a Peer from the peer table. *macAddress* mac address of the peer you wish to delete. Note: deleting a peer that is referenced by messages will cascade out and delete all messages associated with this peer.
   * `deleteMessage(int messageId)` Deletes a message. *messageId* ID of the message you wish to delete
 ### ViewModel (Retrieve)
-  - 
+  - LiveData is a way of accessing data that won't load things right away and can be updated more dynamically. A observeforever function must be called to access data and the data will be retrieved over time.
   * `getPeers()` Returns LiveData<List<Peer>> of all peers in database
   * `getMessages(String macAddress)` Returns LiveData<List<Message>> list of all the messages associated with a peer. *macAddress* is the macAddress of the peer you with to get all messages for. 
