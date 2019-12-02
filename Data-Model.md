@@ -2,10 +2,6 @@
 All interactions with the model should performed through View Model. These interactions include Creation, Retrieval, Updates, and Destruction of rows in the database.
 ## Here is the structure of the database
 ![model](https://user-images.githubusercontent.com/12504656/67107232-a5757100-f191-11e9-93fe-055e7fc5a84e.jpg)
-## Here are the Creation, Deletion, and Retrieval functions inside the ViewModel
-![76959135_2524331557655425_8645041423294398464_n](https://user-images.githubusercontent.com/12504656/68040028-6cfa8a80-fc9b-11e9-9c64-93e32213331d.jpg)
-![74675006_416310955699693_3068149397301755904_n](https://user-images.githubusercontent.com/12504656/68040048-74ba2f00-fc9b-11e9-94af-9c92f29ea85f.jpg)
-![73248173_468454127118725_4636634594391621632_n](https://user-images.githubusercontent.com/12504656/68040074-7c79d380-fc9b-11e9-8292-038a890857da.jpg)
 
 ### ViewModel Insert operations
   * `insertPeer(String macAddress, String nickname)` Adds a new Peer into the peer table, *macAddress* must not be null, nickname may be null
